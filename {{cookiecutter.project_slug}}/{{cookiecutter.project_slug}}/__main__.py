@@ -1,4 +1,4 @@
-"""CLI module"""
+"""CLI module."""
 
 import os
 
@@ -21,7 +21,7 @@ from .logging import LOGGING_LEVELS, setup_logging
 )
 @logging.catch
 def main(logging_level: str) -> None:
-    """Entrypoint."""  # TODO: Replace this with a proper docstring
+    """Entrypoint."""
     setup_logging(logging_level)
 
 

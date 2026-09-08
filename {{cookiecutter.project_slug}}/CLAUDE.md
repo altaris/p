@@ -12,11 +12,11 @@
 
 # Project Layout
 
-Package `{{ cookiecutter.project_slug }}/`, Python `{{ cookiecutter.python_version }}`,
-managed with **uv**.
+Package `{{ cookiecutter.project_slug }}/`, Python
+`{{ cookiecutter.python_version }}`, managed with **uv**.
 
-- **`{{ cookiecutter.project_slug }}/`**: the package itself.
-  `__main__.py` (Click CLI root), `logging.py` (loguru setup).
+- **`{{ cookiecutter.project_slug }}/`**: the package itself. `__main__.py`
+  (Click CLI root), `logging.py` (loguru setup).
 - **`debug.py`**: root-level debugging entrypoint that calls the CLI directly.
 - **`tests/`**: pytest suite, run with `make tests`.
 - **Standalone scripts** (e.g. a `scripts/` directory), when present: run as
@@ -141,12 +141,12 @@ capture the judgment calls the toolchain can't.
   is heavy (torch, datasets, lightning), and it's used in few enough places that
   the repetition stays minimal. A heavy import needed across many methods goes
   at module level instead
-- **Walrus operator**: the user likes `:=` — use it whenever it avoids
-  repeating an expression or an extra line, e.g.
+- **Walrus operator**: the user likes `:=` — use it whenever it avoids repeating
+  an expression or an extra line, e.g.
   ```python
   if (match := pattern.search(line)) is not None:  # ✅
       ...
-  while (chunk := fp.read(4096)):  # ✅
+  while chunk := fp.read(4096):  # ✅
       ...
   ```
 - **Same-line assignment and unpacking**: the user likes these — group related

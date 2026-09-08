@@ -22,7 +22,7 @@
     disallow_untyped_defs  = true
     ignore_missing_imports = true
     pretty                 = true
-    python_version         = "{{ cookiecutter.python_version }}"
+    python_version         = "3.11"
     strict_equality        = true
     warn_redundant_casts   = true
     warn_return_any        = true

@@ -1,4 +1,3 @@
-"""
-.. include:: ../README.md
-.. include:: ../CHANGELOG.md
-"""
+""".. include:: ../README.md
+.. include:: ../CHANGELOG.md.
+"""  # noqa: D205
