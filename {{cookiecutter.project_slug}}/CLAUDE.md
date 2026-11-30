@@ -10,6 +10,16 @@
   first — the user edits cells directly between turns, so a stale in-context
   copy clobbers their work
 
+# Working With Me
+
+- **Interactive choices**: when you need a decision, ask through the choice
+  dialog (question + options I pick with up/down/enter) rather than an open
+  question in prose
+- **Enumerate**: in longer answers, itemize and number your points so I can
+  address each one precisely
+- **Argue**: if you think I'm wrong, say so and why. Don't defer just because I
+  said it
+
 # Project Layout
 
 Package `{{ cookiecutter.project_slug }}/`, Python
